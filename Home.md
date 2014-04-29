@@ -1,1 +1,4 @@
-Welcome to the nanopub guidelines wiki!
+We are collecting examples and templates:
+
+- [[Examples]]
+- [[Templates]]
