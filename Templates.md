@@ -38,11 +38,13 @@ A general template:
         *ADDITIONAL-AUTHORS-AND-CREATORS*
     }
 
+(...)
+
 
 Assertion Templates
 -------------------
 
-_(...)_
+(...)
 
 
 Provenance Templates
@@ -73,8 +75,25 @@ With quoted text:
         :Ass prov:wasDerivedFrom [ prov:value "*QUOTED-TEXT*" ; prov:wasQuotedFrom *ARTICLE-URI* ] .
     }
 
+(...)
+
 
 Publication Info Templates
 --------------------------
 
-_(...)_
+Minimal publication info:
+
+    :Info {
+        : dc:created "*TIMESTAMP*"^^xsd:dateTime .
+        : pav:createdBy orcid:*ORCID-OF-CREATOR* .
+    }
+
+Multiple creators and authors:
+
+    :Info {
+        : dc:created "*TIMESTAMP*"^^xsd:dateTime .
+        : pav:createdBy orcid:*ORCID-OF-CREATOR1* , orcid:*ORCID-OF-CREATOR2* , orcid:*ORCID-OF-CREATOR3* *MORE-CREATORS* .
+        : pav:authoredBy orcid:*ORCID-OF-AUTHOR1* , orcid:*ORCID-OF-AUTHOR2* , orcid:*ORCID-OF-AUTHOR3* *MORE-AUTHORS* .
+    }
+
+(...)
