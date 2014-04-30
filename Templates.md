@@ -12,6 +12,7 @@ A general template:
     @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
     @prefix np: <http://www.nanopub.org/nschema#> .
     @prefix dc: <http://purl.org/dc/terms/> .
+    @prefix prov: <http://www.w3.org/ns/prov#> .
     @prefix pav: <http://swan.mindinformatics.org/ontologies/1.2/pav/> .
     @prefix orcid: <http://orcid.org/> .
     *ADDITIONAL-NAMESPACES*
@@ -52,23 +53,17 @@ Provenance Templates
 
 Assertion was based on a scientific article identified by a DOI:
 
-    @prefix prov: <http://www.w3.org/ns/prov#> .
-
     :Prov {
         :Ass prov:hadPrimarySource <http://dx.doi.org/*DOI*> .
     }
 
 Assertion was based on a PubMed article:
 
-    @prefix prov: <http://www.w3.org/ns/prov#> .
-
     :Prov {
         :Ass prov:hadPrimarySource <http://www.ncbi.nlm.nih.gov/pubmed/*PMID*> .
     }
 
 With quoted text:
-
-    @prefix prov: <http://www.w3.org/ns/prov#> .
 
     :Prov {
         :Ass prov:hadPrimarySource *ARTICLE-URI* .
