@@ -70,6 +70,13 @@ With quoted text:
         :Ass prov:wasDerivedFrom [ prov:value "*QUOTED-TEXT*" ; prov:wasQuotedFrom *ARTICLE-URI* ] .
     }
 
+Assertion was derived from a resource (SOURCE-ENTITY), such as a data set, by an activity (SOURCE-ACTIVITY), such as an automated analysis run on that data set:
+
+    :Prov {
+        :Ass prov:wasDerivedFrom *SOURCE-ENTITY* .
+        :Ass prov:wasGeneratedBy *SOURCE-ACTIVITY* .
+    }
+
 (...)
 
 
