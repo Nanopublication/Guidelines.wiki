@@ -11,7 +11,7 @@ A general template:
     @prefix : <*NANOPUB-URI*> .
     @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
     @prefix np: <http://www.nanopub.org/nschema#> .
-    @prefix dc: <http://purl.org/dc/terms/> .
+    @prefix dct: <http://purl.org/dc/terms/> .
     @prefix prov: <http://www.w3.org/ns/prov#> .
     @prefix pav: <http://swan.mindinformatics.org/ontologies/1.2/pav/> .
     @prefix orcid: <http://orcid.org/> .
@@ -33,7 +33,7 @@ A general template:
     }
 
     :Info {
-        : dc:created "*TIMESTAMP*"^^xsd:dateTime .
+        : dct:created "*TIMESTAMP*"^^xsd:dateTime .
         : pav:createdBy orcid:*ORCID-OF-CREATOR* .
         : pav:authoredBy orcid:*ORCID-OF-AUTHOR* .
         *ADDITIONAL-AUTHORS-AND-CREATORS*
@@ -79,16 +79,24 @@ Publication Info Templates
 Minimal publication info:
 
     :Info {
-        : dc:created "*TIMESTAMP*"^^xsd:dateTime .
+        : dct:created "*TIMESTAMP*"^^xsd:dateTime .
         : pav:createdBy orcid:*ORCID-OF-CREATOR* .
     }
 
 Multiple creators and authors:
 
     :Info {
-        : dc:created "*TIMESTAMP*"^^xsd:dateTime .
+        : dct:created "*TIMESTAMP*"^^xsd:dateTime .
         : pav:createdBy orcid:*ORCID-OF-CREATOR1* , orcid:*ORCID-OF-CREATOR2* , orcid:*ORCID-OF-CREATOR3* *MORE-CREATORS* .
         : pav:authoredBy orcid:*ORCID-OF-AUTHOR1* , orcid:*ORCID-OF-AUTHOR2* , orcid:*ORCID-OF-AUTHOR3* *MORE-AUTHORS* .
+    }
+
+License:
+
+    :Info {
+        *AS-ABOVE*
+        : dct:rights *LICENSE-URI* .
+        : dct:rightsHolder *RIGHTSHOLDER-URI* .
     }
 
 (...)
