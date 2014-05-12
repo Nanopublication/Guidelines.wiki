@@ -19,12 +19,12 @@ A general template:
     
     :Head {
         : a np:Nanopublication .
-        : np:hasAssertion :Ass .
+        : np:hasAssertion :Assert .
         : np:hasProvenance :Prov .
         : np:hasPublicationInfo :Info .
     }
 
-    :Ass {
+    :Assert {
         *ASSERTION-TRIPLES*
     }
 
@@ -54,27 +54,27 @@ Provenance Templates
 Assertion was based on a scientific article identified by a DOI:
 
     :Prov {
-        :Ass prov:hadPrimarySource <http://dx.doi.org/*DOI*> .
+        :Assert prov:hadPrimarySource <http://dx.doi.org/*DOI*> .
     }
 
 Assertion was based on a PubMed article:
 
     :Prov {
-        :Ass prov:hadPrimarySource <http://www.ncbi.nlm.nih.gov/pubmed/*PMID*> .
+        :Assert prov:hadPrimarySource <http://www.ncbi.nlm.nih.gov/pubmed/*PMID*> .
     }
 
 With quoted text:
 
     :Prov {
-        :Ass prov:hadPrimarySource *ARTICLE-URI* .
-        :Ass prov:wasDerivedFrom [ prov:value "*QUOTED-TEXT*" ; prov:wasQuotedFrom *ARTICLE-URI* ] .
+        :Assert prov:hadPrimarySource *ARTICLE-URI* .
+        :Assert prov:wasDerivedFrom [ prov:value "*QUOTED-TEXT*" ; prov:wasQuotedFrom *ARTICLE-URI* ] .
     }
 
 Assertion was derived from a resource (SOURCE-ENTITY), such as a data set, by an activity (SOURCE-ACTIVITY), such as an automated analysis run on that data set:
 
     :Prov {
-        :Ass prov:wasDerivedFrom *SOURCE-ENTITY* .
-        :Ass prov:wasGeneratedBy *SOURCE-ACTIVITY* .
+        :Assert prov:wasDerivedFrom *SOURCE-ENTITY* .
+        :Assert prov:wasGeneratedBy *SOURCE-ACTIVITY* .
     }
 
 (...)
