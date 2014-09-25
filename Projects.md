@@ -7,6 +7,7 @@ General / Infrastructure
 - http://sadiframework.org/content/
 - http://nanopub.inn.ac/
 - http://nanobrowser.inn.ac/
+- https://www.aje.com/en/education/other-resources/articles/nanopublications-and-mini-monographs
 
 
 Life Sciences
@@ -17,6 +18,10 @@ Life Sciences
 - https://github.com/tkuhn/bel2nanopub
 - http://www.phortosconsultants.com/index.php/euretos
 - http://isa-tools.github.io/soapdenovo2/
+- http://www.semantic-web-journal.net/content/converting-nextprot-linked-data-and-nanopublications
+- http://tw.rpi.edu/web/doc/cshals_2014_redrugs_poster
+- http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6720773&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6720773
+- http://m.spru.it/edu/msc/open/ms2013-03-nanopublications
 
 Humanities
 ----------
