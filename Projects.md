@@ -16,7 +16,7 @@ Life Sciences
 - http://www.genomicmedicinealliance.org/working-groups/genome-informatics
 - https://github.com/tkuhn/bel2nanopub
 - http://www.phortosconsultants.com/index.php/euretos
-
+- http://isa-tools.github.io/soapdenovo2/
 
 Humanities
 ----------
