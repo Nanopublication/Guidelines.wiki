@@ -30,6 +30,7 @@ This is a collection of publications on nanopublications.
 
 -  Barend Mons,	Herman van Haagen, Christine Chichester, Peter-Bram 't Hoen, Johan T den Dunnen, Gertjan van Ommen, Erik van Mulligen, Bharat Singh, Rob Hooft, Marco Roos, Joel Hammond, Bruce Kiesel, Belinda Giardine, Jan Velterop, Paul Groth, and Erik Schultes. **The value of data.** Nature genetics, 43(4), 2011. http://www.nature.com/ng/journal/v43/n4/abs/ng0411-281.html
 - Amanda Clare, Samuel Croset, Christoph Grabmueller, Senay Kafkas, Maria Liakata, Anika Oellrich, Dietrich Rebholz-Schuhmann. **Exploring the Generation and Integration of Publishable Scientific Facts Using the Concept of Nano-publications.** In Proceedings of the 1st Workshop on Semantic Publishing 2011. CEUR-WS, 2011. http://ceur-ws.org/Vol-721/paper-02.pdf
+- Christine Chichester and Barend Mons. **Collaboration and the semantic web.** In Collaborative computational technologies for biomedical research. 2011. http://onlinelibrary.wiley.com/doi/10.1002/9781118026038.ch26/summary
 
 
 2010
