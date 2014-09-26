@@ -5,7 +5,7 @@ This is a collection of publications on nanopublications.
 ----
 
 - Tobias Kuhn and Michel Dumontier. **Trusty URIs: Verifiable, Immutable, and Permanent Digital Artifacts for Linked Data.** In Proceedings of the 11th Extended Semantic Web Conference (ESWC). Springer, 2014. http://arxiv.org/pdf/1401.5775
-- Christine Chichester, Pascale Gaudet, Oliver Karch, Paul Groth, Lydie Lane, Amos Bairoch, Barend Mons, Antonis Loizou. **Querying neXtProt nanopublications and their value for insights on sequence variants and tissue expression** Web Semantics: Science, Services and Agents on the World Wide Web, 2014. http://w.websemanticsjournal.org/index.php/ps/article/download/363/384
+- Christine Chichester, Pascale Gaudet, Oliver Karch, Paul Groth, Lydie Lane, Amos Bairoch, Barend Mons, Antonis Loizou. **Querying neXtProt nanopublications and their value for insights on sequence variants and tissue expression.** Web Semantics: Science, Services and Agents on the World Wide Web, 2014. http://w.websemanticsjournal.org/index.php/ps/article/download/363/384
 
 
 2013
