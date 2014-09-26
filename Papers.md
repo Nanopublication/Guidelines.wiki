@@ -11,6 +11,8 @@ This is a collection of publications on nanopublications.
 ----
 
 - Tobias Kuhn, Paolo Emilio Barbano, Mate Levente Nagy, and Michael Krauthammer. **Broadening the Scope of Nanopublications.** In Proceedings of the 10th Extended Semantic Web Conference (ESWC). Springer, 2013. http://www.tkuhn.ch/pub/kuhn2013eswc.pdf
+- Eleni Mina, Mark Thompson, Rajaram Kaliyaperumal, Jun Zhao, Zuotian Tatum, Kristina Hettne, Erik A. Schultes, and Marco Roos. **Nanopublications for Exposing Experimental Data in the Life-sciences: A Huntington's Disease Case Study.** In Proceedings of SWAT4LS, 2013. http://ceur-ws.org/Vol-1114/Session2_Mina.pdf
+- James P. McCusker, Timothy Lebo, Michael Krauthammer, and Deborah L. McGuinness. **Next Generation Cancer Data Discovery, Access, and Integration Using Prizms and Nanopublications.** In Proceedings of Data Integration in the Life Sciences (DILS), 2013. http://tw.rpi.edu/media/latest/dils2013.pdf
 
 
 2012
@@ -18,6 +20,7 @@ This is a collection of publications on nanopublications.
 
 - George P Patrinos, David N Cooper, Erik van Mulligen, Vassiliki Gkantouna, Giannis Tzimas, Zuotian Tatum, Erik Schultes, Marco Roos, and Barend Mons. **Microattribution and nanopublication as means to incentivize the placement of human genome variation data into the public domain.** Human mutation 33(11), 2012. http://onlinelibrary.wiley.com/doi/10.1002/humu.22144/full
 - Tobias Kuhn and Michael Krauthammer. **Underspecified Scientific Claims in Nanopublications.** In Proceedings of the Workshop on the Web of Linked Entities (WoLE). CEUR-WS, 2012. http://www.tkuhn.ch/pub/kuhn2012wole.pdf
+- Andrew Gibson, Jesse C.J. van Dam, Erik A. Schultes, Marco Roos, and Barend Mons. **Towards Computational Evaluation of Evidence for Scientific Assertions with Nanopublications and Cardinal Assertions.** In Proceedings of the 5th International Workshop on Semantic Web Applications and Tools for Life Sciences (SWAT4LS), 2012. http://ceur-ws.org/Vol-952/paper_26.pdf
 
 
 2011
