@@ -22,6 +22,7 @@ Life Sciences
 - http://tw.rpi.edu/web/doc/cshals_2014_redrugs_poster
 - http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6720773&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6720773
 - http://m.spru.it/edu/msc/open/ms2013-03-nanopublications
+- http://iphylo.blogspot.co.uk/2015/01/annotating-gbif-from-datasets-to.html
 
 Humanities
 ----------
